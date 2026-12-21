@@ -1,4 +1,9 @@
-# React + Vite
+# CodeReads · Aplicação web em React e Vite
+
+Aplicação web CodeReads em React e Vite com navegação entre páginas.
+
+## Dependências
+
 utilizar as dependências 
 
 https://react-icons.github.io/react-icons/icons?name=fi
